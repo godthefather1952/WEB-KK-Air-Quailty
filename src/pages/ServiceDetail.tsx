@@ -2,6 +2,7 @@ import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { CheckCircle2, Phone, ArrowRight, ShieldCheck, Zap, Wind, Flame } from 'lucide-react';
 import { motion } from 'motion/react';
+import { useIsMobile } from '@/hooks/useIsMobile';
 
 const serviceData: Record<string, any> = {
   'air-duct-cleaning': {
@@ -81,6 +82,7 @@ const serviceData: Record<string, any> = {
 export default function ServiceDetail() {
   const { slug } = useParams();
   const service = serviceData[slug || 'air-duct-cleaning'];
+  const isMobile = useIsMobile();
 
   if (!service) return <div>Service not found</div>;
 
@@ -99,8 +101,9 @@ export default function ServiceDetail() {
         </div>
         <div className="container mx-auto px-4 md:px-6 relative z-10">
           <motion.div 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: isMobile ? 10 : 20 }}
             animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: isMobile ? 0.3 : 0.6 }}
             className="max-w-3xl"
           >
             <Link to="/services" className="text-brand-gold font-bold mb-4 flex items-center gap-2">

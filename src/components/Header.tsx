@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils';
 
 const navLinks = [
   { name: 'Home', href: '/' },
-  { name: 'Services', href: '/services' },
+  { name: 'Services', href: '/#services' },
   { name: 'About Us', href: '/about' },
   { name: 'Reviews', href: '/reviews' },
   { name: 'Contact', href: '/contact' },
@@ -27,6 +27,24 @@ export default function Header() {
   useEffect(() => {
     setIsOpen(false);
   }, [location]);
+
+  const handleLinkClick = (href: string) => {
+    // If clicking the same page, scroll to top
+    if (location.pathname === href && !href.includes('#')) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } 
+    // If clicking the same hash, scroll to section
+    else if (location.pathname === '/' && href === '/#services' && location.hash === '#services') {
+      const element = document.getElementById('services');
+      if (element) {
+        const headerOffset = 100;
+        const elementPosition = element.getBoundingClientRect().top;
+        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+        window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+      }
+    }
+    setIsOpen(false);
+  };
 
   return (
     <header className={cn(
@@ -50,6 +68,7 @@ export default function Header() {
             <Link
               key={link.name}
               to={link.href}
+              onClick={() => handleLinkClick(link.href)}
               className={cn(
                 "text-sm font-semibold transition-colors hover:text-brand-gold",
                 location.pathname === link.href ? "text-brand-gold" : "text-headline"
@@ -97,6 +116,7 @@ export default function Header() {
                 <Link
                   key={link.name}
                   to={link.href}
+                  onClick={() => handleLinkClick(link.href)}
                   className={cn(
                     "text-lg font-semibold py-2 border-b border-border/50 transition-colors",
                     location.pathname === link.href ? "text-brand-gold" : "text-headline"

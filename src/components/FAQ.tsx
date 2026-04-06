@@ -2,9 +2,11 @@ import React, { useState } from 'react';
 import { Plus, Minus } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { cn } from '@/lib/utils';
+import { useIsMobile } from '@/hooks/useIsMobile';
 
 function FAQItem({ question, answer }: { question: string; answer: string; key?: any }) {
   const [isOpen, setIsOpen] = useState(false);
+  const isMobile = useIsMobile();
 
   return (
     <div className="border-b border-border last:border-0">
@@ -25,7 +27,7 @@ function FAQItem({ question, answer }: { question: string; answer: string; key?:
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: 'auto', opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.3, ease: 'easeInOut' }}
+            transition={{ duration: isMobile ? 0.2 : 0.3, ease: 'easeInOut' }}
             className="overflow-hidden"
           >
             <div className="pb-6 text-body leading-relaxed">

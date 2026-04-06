@@ -1,17 +1,26 @@
 import React from 'react';
 import { Mail, Phone, MapPin, Clock, Send, ChevronDown } from 'lucide-react';
 import { motion } from 'motion/react';
+import { useIsMobile } from '@/hooks/useIsMobile';
 
 export default function Contact() {
+  const isMobile = useIsMobile();
+
   return (
     <div className="flex flex-col w-full">
       {/* Hero */}
       <section className="bg-brand-blue py-20 text-white">
         <div className="container mx-auto px-4 md:px-6 text-center">
-          <h1 className="text-4xl md:text-5xl text-white mb-6">Contact Us</h1>
-          <p className="text-xl text-blue-100 max-w-2xl mx-auto">
-            Have questions or ready to book? We're here to help. Reach out to us today for a free inspection and quote.
-          </p>
+          <motion.div
+            initial={{ opacity: 0, y: isMobile ? 10 : 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: isMobile ? 0.3 : 0.6 }}
+          >
+            <h1 className="text-4xl md:text-5xl text-white mb-6">Contact Us</h1>
+            <p className="text-xl text-blue-100 max-w-2xl mx-auto">
+              Have questions or ready to book? We're here to help. Reach out to us today for a free inspection and quote.
+            </p>
+          </motion.div>
         </div>
       </section>
 
@@ -19,7 +28,13 @@ export default function Contact() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
             {/* Contact Info */}
-            <div className="flex flex-col gap-12">
+            <motion.div 
+              initial={{ opacity: 0, x: isMobile ? 0 : -30, y: isMobile ? 10 : 0 }}
+              whileInView={{ opacity: 1, x: 0, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: isMobile ? 0.3 : 0.6 }}
+              className="flex flex-col gap-12"
+            >
               <div className="flex flex-col gap-6">
                 <h2 className="text-3xl">Get in Touch</h2>
                 <p className="text-lg text-body leading-relaxed">
@@ -68,10 +83,16 @@ export default function Contact() {
                   <p className="text-sm text-gray-500">Closed Sundays</p>
                 </div>
               </div>
-            </div>
+            </motion.div>
 
             {/* Contact Form */}
-            <div className="card-shadow p-8 md:p-12">
+            <motion.div 
+              initial={{ opacity: 0, x: isMobile ? 0 : 30, y: isMobile ? 10 : 0 }}
+              whileInView={{ opacity: 1, x: 0, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: isMobile ? 0.3 : 0.6 }}
+              className="card-shadow p-8 md:p-12"
+            >
               <h3 className="text-2xl mb-8">Request a Free Quote</h3>
               <form className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="flex flex-col gap-2">
@@ -126,7 +147,7 @@ export default function Contact() {
                   </button>
                 </div>
               </form>
-            </div>
+            </motion.div>
           </div>
         </div>
       </section>

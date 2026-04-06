@@ -8,13 +8,34 @@ import Contact from './pages/Contact';
 import Reviews from './pages/Reviews';
 import ServiceDetail from './pages/ServiceDetail';
 
-// Scroll to top on route change
+// Scroll to top or section on route change
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
+    if (hash) {
+      const element = document.getElementById(hash.replace('#', ''));
+      if (element) {
+        // Small delay to ensure layout is stable and mobile menu has started closing
+        const timeoutId = setTimeout(() => {
+          const headerOffset = 100;
+          const elementPosition = element.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+        }, 100);
+        return () => clearTimeout(timeoutId);
+      }
+    } else {
+      window.scrollTo({
+        top: 0,
+        behavior: 'auto'
+      });
+    }
+  }, [pathname, hash]);
   
   return null;
 }

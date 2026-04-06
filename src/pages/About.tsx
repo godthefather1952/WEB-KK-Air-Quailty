@@ -2,17 +2,26 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ShieldCheck, Users, Award, Target } from 'lucide-react';
 import { motion } from 'motion/react';
+import { useIsMobile } from '@/hooks/useIsMobile';
 
 export default function About() {
+  const isMobile = useIsMobile();
+
   return (
     <div className="flex flex-col w-full">
       {/* Hero */}
       <section className="bg-brand-blue py-20 text-white">
         <div className="container mx-auto px-4 md:px-6 text-center">
-          <h1 className="text-4xl md:text-5xl text-white mb-6">About Us</h1>
-          <p className="text-xl text-blue-100 max-w-2xl mx-auto">
-            Dedicated to improving indoor air quality and home safety for Georgia families since 2010.
-          </p>
+          <motion.div
+            initial={{ opacity: 0, y: isMobile ? 10 : 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: isMobile ? 0.3 : 0.6 }}
+          >
+            <h1 className="text-4xl md:text-5xl text-white mb-6">About Us</h1>
+            <p className="text-xl text-blue-100 max-w-2xl mx-auto">
+              Dedicated to improving indoor air quality and home safety for Georgia families since 2010.
+            </p>
+          </motion.div>
         </div>
       </section>
 
@@ -20,7 +29,13 @@ export default function About() {
       <section className="py-24 bg-white">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="flex flex-col gap-8">
+            <motion.div 
+              initial={{ opacity: 0, x: isMobile ? 0 : -30, y: isMobile ? 10 : 0 }}
+              whileInView={{ opacity: 1, x: 0, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: isMobile ? 0.3 : 0.6 }}
+              className="flex flex-col gap-8"
+            >
               <div className="flex flex-col gap-4">
                 <span className="text-brand-gold font-bold tracking-widest uppercase text-sm">Our Mission</span>
                 <h2 className="text-3xl md:text-4xl">Clean Air, Safe Homes, Better Living</h2>
@@ -41,8 +56,14 @@ export default function About() {
                   <span className="text-sm font-bold text-headline uppercase tracking-wider">Happy Homes</span>
                 </div>
               </div>
-            </div>
-            <div className="relative">
+            </motion.div>
+            <motion.div 
+              initial={{ opacity: 0, scale: isMobile ? 1 : 0.9, y: isMobile ? 10 : 0 }}
+              whileInView={{ opacity: 1, scale: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: isMobile ? 0.3 : 0.6 }}
+              className="relative"
+            >
               <div className="absolute -inset-4 bg-brand-gold/10 rounded-3xl rotate-3 -z-10"></div>
               <img 
                 src="https://picsum.photos/seed/about-team/800/600" 
@@ -50,7 +71,7 @@ export default function About() {
                 className="rounded-2xl shadow-xl w-full object-cover aspect-[4/3]"
                 referrerPolicy="no-referrer"
               />
-            </div>
+            </motion.div>
           </div>
         </div>
       </section>

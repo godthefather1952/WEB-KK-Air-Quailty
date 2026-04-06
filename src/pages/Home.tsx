@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, Phone, Star, Flame, Wind, ShieldCheck, Sparkles } from 'lucide-react';
 import { motion } from 'motion/react';
 import { cn } from '@/lib/utils';
+import { useIsMobile } from '@/hooks/useIsMobile';
 import TrustBar from '@/components/TrustBar';
 import BeforeAfterSlider from '@/components/BeforeAfterSlider';
 import ServiceAreas from '@/components/ServiceAreas';
@@ -57,6 +58,8 @@ const beforeAfterCards = [
 ];
 
 export default function Home() {
+  const isMobile = useIsMobile();
+
   return (
     <div className="flex flex-col w-full">
       {/* Hero Section */}
@@ -64,9 +67,9 @@ export default function Home() {
         <div className="container mx-auto px-3 md:px-6">
           <div className="grid grid-cols-2 gap-3 sm:gap-6 md:gap-12 items-center">
             <motion.div 
-              initial={{ opacity: 0, x: -30 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6 }}
+              initial={{ opacity: 0, x: isMobile ? 0 : -30, y: isMobile ? 10 : 0 }}
+              animate={{ opacity: 1, x: 0, y: 0 }}
+              transition={{ duration: isMobile ? 0.3 : 0.6 }}
               className="flex flex-col gap-3 sm:gap-5 md:gap-8"
             >
               <div className="flex flex-col gap-1.5 sm:gap-3 md:gap-4">
@@ -116,9 +119,9 @@ export default function Home() {
             </motion.div>
 
             <motion.div 
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
+              initial={{ opacity: 0, scale: isMobile ? 1 : 0.9, y: isMobile ? 10 : 0 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              transition={{ duration: isMobile ? 0.3 : 0.6, delay: isMobile ? 0.1 : 0.2 }}
               className="relative flex justify-end"
             >
               <div className="relative w-full max-w-md">
@@ -152,7 +155,13 @@ export default function Home() {
       <section className="py-24 bg-background">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="flex flex-col gap-8">
+            <motion.div 
+              initial={{ opacity: 0, x: isMobile ? 0 : -30, y: isMobile ? 10 : 0 }}
+              whileInView={{ opacity: 1, x: 0, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: isMobile ? 0.3 : 0.6 }}
+              className="flex flex-col gap-8"
+            >
               <div className="flex flex-col gap-4">
                 <h2 className="text-3xl md:text-4xl">See the Difference Instantly</h2>
                 <p className="text-lg text-body">
@@ -185,34 +194,53 @@ export default function Home() {
                   );
                 })}
               </div>
-            </div>
+            </motion.div>
 
-            <div className="flex flex-col gap-4">
+            <motion.div 
+              initial={{ opacity: 0, scale: isMobile ? 1 : 0.9, y: isMobile ? 10 : 0 }}
+              whileInView={{ opacity: 1, scale: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: isMobile ? 0.3 : 0.6 }}
+              className="flex flex-col gap-4"
+            >
               <BeforeAfterSlider 
                 beforeImage="https://picsum.photos/seed/dirty-duct/800/600"
                 afterImage="https://picsum.photos/seed/clean-duct/800/600"
               />
               <p className="text-center text-sm text-gray-500 italic">Drag the slider to compare</p>
-            </div>
+            </motion.div>
           </div>
         </div>
       </section>
 
       {/* Services Section */}
-      <section className="py-24 bg-white">
+      <section id="services" className="py-24 bg-white">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-16">
+          <motion.div 
+            initial={{ opacity: 0, y: isMobile ? 10 : 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: isMobile ? 0.3 : 0.6 }}
+            className="text-center mb-16"
+          >
             <h2 className="text-3xl md:text-4xl mb-4">Breathe Easy with Our Expert Cleaning</h2>
             <p className="text-lg text-body max-w-2xl mx-auto">
               Professional cleaning that improves air quality, safety, and performance for your home or business.
             </p>
-          </div>
+          </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {services.map((service, i) => (
               <motion.div 
                 key={i}
-                whileHover={{ y: -10 }}
+                initial={{ opacity: 0, y: isMobile ? 10 : 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ 
+                  duration: isMobile ? 0.3 : 0.5, 
+                  delay: isMobile ? 0 : i * 0.1 
+                }}
+                whileHover={isMobile ? {} : { y: -10 }}
                 className="card-shadow flex flex-col h-full"
               >
                 <img 

@@ -2,6 +2,7 @@ import React from 'react';
 import { Star, Quote, User } from 'lucide-react';
 import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
+import { useIsMobile } from '@/hooks/useIsMobile';
 
 const reviews = [
   {
@@ -43,6 +44,8 @@ const reviews = [
 ];
 
 export default function Reviews() {
+  const isMobile = useIsMobile();
+
   return (
     <div className="flex flex-col w-full">
       {/* Hero */}
@@ -85,10 +88,13 @@ export default function Reviews() {
             {reviews.map((review, i) => (
               <motion.div 
                 key={i}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: isMobile ? 10 : 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
+                transition={{ 
+                  duration: isMobile ? 0.3 : 0.5,
+                  delay: isMobile ? 0 : i * 0.1 
+                }}
                 className="card-shadow p-8 flex flex-col gap-6"
               >
                 <div className="flex justify-between items-start">
