@@ -1,0 +1,259 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight, CheckCircle2, Phone, Star } from 'lucide-react';
+import { motion } from 'motion/react';
+import { cn } from '@/lib/utils';
+import TrustBar from '@/components/TrustBar';
+import BeforeAfterSlider from '@/components/BeforeAfterSlider';
+import ServiceAreas from '@/components/ServiceAreas';
+import FAQ from '@/components/FAQ';
+
+const services = [
+  {
+    title: "Air Duct Cleaning",
+    description: "We remove dust and allergens to improve airflow and indoor air quality.",
+    image: "https://picsum.photos/seed/ducts/600/400",
+    link: "/services/air-duct-cleaning"
+  },
+  {
+    title: "Dryer Vent Cleaning",
+    description: "We remove lint buildup to reduce fire risk and improve dryer efficiency.",
+    image: "https://picsum.photos/seed/dryer/600/400",
+    link: "/services/dryer-vent-cleaning"
+  },
+  {
+    title: "HVAC Inspection",
+    description: "We inspect systems to prevent costly issues and ensure peak performance.",
+    image: "https://picsum.photos/seed/hvac/600/400",
+    link: "/services/hvac-inspection"
+  }
+];
+
+const beforeAfterCards = [
+  {
+    type: "Before",
+    text: "Lint buildup creates a serious fire hazard",
+    status: "danger"
+  },
+  {
+    type: "After",
+    text: "Cleaning reduces fire risk",
+    status: "success"
+  },
+  {
+    type: "Before",
+    text: "Dust and allergens circulate",
+    status: "danger"
+  },
+  {
+    type: "After",
+    text: "Cleaner ducts improve air quality",
+    status: "success"
+  }
+];
+
+export default function Home() {
+  return (
+    <div className="flex flex-col w-full">
+      {/* Hero Section */}
+      <section className="relative overflow-hidden bg-white pt-16 pb-24 md:pt-24 md:pb-32">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <motion.div 
+              initial={{ opacity: 0, x: -30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6 }}
+              className="flex flex-col gap-8"
+            >
+              <div className="flex flex-col gap-4">
+                <span className="text-brand-gold font-bold tracking-widest uppercase text-sm">Premium Cleaning Services</span>
+                <h1 className="text-4xl md:text-5xl lg:text-6xl leading-tight">
+                  Professional Air Duct & <br className="hidden md:block" />
+                  <span className="text-brand-blue">Dryer Vent Cleaning</span>
+                </h1>
+                <p className="text-xl text-body leading-relaxed max-w-xl">
+                  Improve your air quality, increase airflow, and reduce fire risks — all in one professional visit.
+                </p>
+              </div>
+
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {[
+                  "Cleaner air for your family",
+                  "Reduced fire hazards",
+                  "Better HVAC performance",
+                  "Improved airflow"
+                ].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3 text-headline font-semibold">
+                    <CheckCircle2 className="text-brand-gold" size={20} />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Link to="/contact" className="btn-gold px-8 py-4 text-center">
+                  Book Now
+                </Link>
+                <Link to="/contact" className="btn-blue px-8 py-4 text-center">
+                  Get Free Quote
+                </Link>
+              </div>
+
+              <div className="flex items-center gap-4 pt-4">
+                <div className="w-12 h-12 rounded-full bg-brand-blue/10 flex items-center justify-center text-brand-blue">
+                  <Phone size={24} />
+                </div>
+                <div className="flex flex-col">
+                  <span className="text-sm text-gray-500 font-medium">Call for immediate service</span>
+                  <a href="tel:+14708382105" className="text-xl font-bold text-headline hover:text-brand-blue transition-colors">
+                    (470) 838-2105
+                  </a>
+                </div>
+              </div>
+            </motion.div>
+
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="relative flex justify-center lg:justify-end"
+            >
+              <div className="relative w-full max-w-md">
+                <div className="absolute -inset-4 bg-brand-gold/10 rounded-3xl -rotate-3 -z-10"></div>
+                <img 
+                  src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=800&h=1200" 
+                  alt="Professional technician cleaning a vent with specialized equipment" 
+                  className="rounded-2xl shadow-2xl w-full object-cover aspect-[3/4] lg:aspect-auto"
+                  referrerPolicy="no-referrer"
+                />
+                <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl border border-border flex items-center gap-4">
+                  <div className="flex text-brand-gold">
+                    {[1, 2, 3, 4, 5].map((star) => (
+                      <Star key={star} size={20} fill="currentColor" />
+                    ))}
+                  </div>
+                  <div className="flex flex-col">
+                    <span className="font-bold text-headline leading-tight">5-Star Rated</span>
+                    <span className="text-xs text-gray-500 font-medium tracking-wide uppercase">Service</span>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      <TrustBar />
+
+      {/* Before/After Section */}
+      <section className="py-24 bg-background">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div className="flex flex-col gap-8">
+              <div className="flex flex-col gap-4">
+                <h2 className="text-3xl md:text-4xl">See the Difference Instantly</h2>
+                <p className="text-lg text-body">
+                  Years of dust, debris, and lint removed in one professional cleaning. Our process is thorough and visible.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                {beforeAfterCards.map((card, i) => (
+                  <div key={i} className="card-shadow p-6 flex flex-col gap-2">
+                    <span className={cn(
+                      "text-xs font-bold uppercase tracking-widest",
+                      card.type === "Before" ? "text-red-500" : "text-green-600"
+                    )}>
+                      {card.type}
+                    </span>
+                    <p className="font-bold text-headline">{card.text}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="flex flex-col gap-4">
+              <BeforeAfterSlider 
+                beforeImage="https://picsum.photos/seed/dirty-duct/800/600"
+                afterImage="https://picsum.photos/seed/clean-duct/800/600"
+              />
+              <p className="text-center text-sm text-gray-500 italic">Drag the slider to compare</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl mb-4">Breathe Easy with Our Expert Cleaning</h2>
+            <p className="text-lg text-body max-w-2xl mx-auto">
+              Professional cleaning that improves air quality, safety, and performance for your home or business.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {services.map((service, i) => (
+              <motion.div 
+                key={i}
+                whileHover={{ y: -10 }}
+                className="card-shadow flex flex-col h-full"
+              >
+                <img 
+                  src={service.image} 
+                  alt={service.title} 
+                  className="w-full h-56 object-cover"
+                  referrerPolicy="no-referrer"
+                />
+                <div className="p-8 flex flex-col gap-4 flex-grow">
+                  <h3 className="text-xl">{service.title}</h3>
+                  <p className="text-body leading-relaxed">{service.description}</p>
+                  <Link 
+                    to={service.link} 
+                    className="mt-auto flex items-center gap-2 text-brand-blue font-bold hover:text-brand-gold transition-colors"
+                  >
+                    Learn More <ArrowRight size={18} />
+                  </Link>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <ServiceAreas />
+
+      <FAQ />
+
+      {/* Final CTA Section */}
+      <section className="py-24 bg-brand-blue text-white overflow-hidden relative">
+        <div className="absolute top-0 right-0 w-1/3 h-full bg-white/5 -skew-x-12 translate-x-1/2"></div>
+        <div className="container mx-auto px-4 md:px-6 relative z-10">
+          <div className="max-w-4xl mx-auto text-center flex flex-col gap-8">
+            <h2 className="text-3xl md:text-5xl text-white">Ready to Breathe Cleaner Air?</h2>
+            <p className="text-xl text-blue-100">
+              Book your service or request a free quote today. Our team is ready to serve you anywhere in Georgia.
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+              <Link to="/contact" className="btn-gold px-10 py-4 text-lg w-full sm:w-auto">
+                Book Now
+              </Link>
+              <Link to="/contact" className="bg-white text-brand-blue hover:bg-blue-50 font-bold py-4 px-10 rounded-lg transition-all w-full sm:w-auto">
+                Get Free Quote
+              </Link>
+            </div>
+
+            <div className="flex flex-col items-center gap-2 pt-4">
+              <span className="text-blue-200 font-medium">Or give us a call at</span>
+              <a href="tel:+14708382105" className="text-3xl md:text-4xl font-bold text-white hover:text-brand-gold transition-colors">
+                (470) 838-2105
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
