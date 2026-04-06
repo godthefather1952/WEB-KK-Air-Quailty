@@ -204,8 +204,8 @@ export default function Home() {
               className="flex flex-col gap-4"
             >
               <BeforeAfterSlider 
-                beforeImage="https://picsum.photos/seed/dirty-duct/800/600"
-                afterImage="https://picsum.photos/seed/clean-duct/800/600"
+                beforeImage="/public/before.jpg"
+                afterImage="/public/after.jpg"
               />
               <p className="text-center text-sm text-gray-500 italic">Drag the slider to compare</p>
             </motion.div>
