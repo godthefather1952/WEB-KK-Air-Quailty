@@ -47,7 +47,7 @@ const serviceData: Record<string, any> = {
     ],
     process: [
       "Airflow measurement before cleaning.",
-      "Mechanical brush cleaning of the entire vent line.",
+      "Mechanical brush cleaning of the entire ductwork line.",
       "Vacuum removal of all loosened lint.",
       "Cleaning of the transition duct and lint trap area.",
       "Final airflow test to confirm maximum efficiency."
@@ -182,9 +182,20 @@ export default function ServiceDetail() {
                     <Phone size={20} />
                     (470) 838-2105
                   </a>
-                  <Link to="/contact" className="btn-gold text-center py-4">
+                  <Link to="/contact#contact-form" className="btn-gold text-center py-4">
                     Get Free Quote
                   </Link>
+                  <div className="mt-4 pt-4 border-t border-white/10 flex flex-col items-center gap-2">
+                    <p className="text-xs text-blue-200 font-bold uppercase tracking-widest">Busy Now?</p>
+                    <a 
+                      href="https://calendly.com/kkairquality/30min?back=1&month=2026-04"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full inline-flex items-center justify-center bg-white text-brand-blue hover:bg-brand-gold hover:text-white py-3 rounded-full text-sm font-bold transition-all duration-300 shadow-sm"
+                    >
+                      Schedule Call
+                    </a>
+                  </div>
                 </div>
                 <div className="pt-4 border-t border-white/10 text-center">
                   <p className="text-sm text-blue-200">Serving all of Georgia</p>
@@ -204,7 +215,7 @@ export default function ServiceDetail() {
               Regular maintenance is the key to a healthy home and an efficient HVAC system. Schedule your {service.title} today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link to="/contact" className="btn-gold px-10 py-4">Book Now</Link>
+              <Link to="/contact#contact-form" className="btn-gold px-10 py-4">Book Now</Link>
               <a href="tel:+14708382105" className="btn-blue px-10 py-4 flex items-center justify-center gap-2">
                 <Phone size={20} /> Call Us
               </a>

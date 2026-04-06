@@ -98,10 +98,10 @@ export default function Home() {
               </ul>
 
               <div className="flex flex-col xl:flex-row gap-2 sm:gap-3 md:gap-4">
-                <Link to="/contact" className="btn-gold px-2 py-1.5 sm:px-4 sm:py-2 md:px-8 md:py-4 text-center text-[9px] sm:text-[11px] md:text-base">
+                <Link to="/contact#contact-form" className="btn-gold px-2 py-1.5 sm:px-4 sm:py-2 md:px-8 md:py-4 text-center text-[9px] sm:text-[11px] md:text-base">
                   Book Now
                 </Link>
-                <Link to="/contact" className="btn-blue px-2 py-1.5 sm:px-4 sm:py-2 md:px-8 md:py-4 text-center text-[9px] sm:text-[11px] md:text-base">
+                <Link to="/contact#contact-form" className="btn-blue px-2 py-1.5 sm:px-4 sm:py-2 md:px-8 md:py-4 text-center text-[9px] sm:text-[11px] md:text-base">
                   Get Free Quote
                 </Link>
               </div>
@@ -280,10 +280,10 @@ export default function Home() {
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-              <Link to="/contact" className="btn-gold px-10 py-4 text-lg w-full sm:w-auto">
+              <Link to="/contact#contact-form" className="btn-gold px-10 py-4 text-lg w-full sm:w-auto">
                 Book Now
               </Link>
-              <Link to="/contact" className="bg-white text-brand-blue hover:bg-blue-50 font-bold py-4 px-10 rounded-lg transition-all w-full sm:w-auto">
+              <Link to="/contact#contact-form" className="bg-white text-brand-blue hover:bg-blue-50 font-bold py-4 px-10 rounded-lg transition-all w-full sm:w-auto">
                 Get Free Quote
               </Link>
             </div>

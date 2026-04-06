@@ -53,7 +53,11 @@ export default function Header() {
     )}>
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-2 group">
+        <Link 
+          to="/" 
+          onClick={() => handleLinkClick('/')}
+          className="flex items-center gap-2 group"
+        >
           <img 
             src="/logo.png" 
             alt="K.K. Air Quality LLC Logo" 
@@ -88,7 +92,7 @@ export default function Header() {
             <Phone size={18} />
             (470) 838-2105
           </a>
-          <Link to="/contact" className="btn-gold">
+          <Link to="/contact#contact-form" className="btn-gold">
             Book Now
           </Link>
         </div>
@@ -133,7 +137,7 @@ export default function Header() {
                   <Phone size={18} />
                   (470) 838-2105
                 </a>
-                <Link to="/contact" className="btn-gold text-center">
+                <Link to="/contact#contact-form" className="btn-gold text-center">
                   Book Now
                 </Link>
               </div>
