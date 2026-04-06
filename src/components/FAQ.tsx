@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChevronDown } from 'lucide-react';
+import { Plus, Minus } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { cn } from '@/lib/utils';
 
@@ -13,13 +13,11 @@ function FAQItem({ question, answer }: { question: string; answer: string; key?:
         className="w-full py-6 flex items-center justify-between text-left hover:text-brand-blue transition-colors group"
       >
         <span className="text-lg font-bold text-headline group-hover:text-brand-blue">{question}</span>
-        <ChevronDown 
-          className={cn(
-            "text-gray-400 transition-transform duration-300",
-            isOpen && "rotate-180 text-brand-blue"
-          )} 
-          size={24} 
-        />
+        {isOpen ? (
+          <Minus className="text-brand-blue shrink-0 transition-colors duration-300" size={24} />
+        ) : (
+          <Plus className="text-gray-400 shrink-0 transition-colors duration-300" size={24} />
+        )}
       </button>
       <AnimatePresence>
         {isOpen && (

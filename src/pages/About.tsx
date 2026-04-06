@@ -25,7 +25,7 @@ export default function About() {
                 <span className="text-brand-gold font-bold tracking-widest uppercase text-sm">Our Mission</span>
                 <h2 className="text-3xl md:text-4xl">Clean Air, Safe Homes, Better Living</h2>
                 <p className="text-lg text-body leading-relaxed">
-                  At Georgia Air Duct & Dryer Vent Cleaning, our mission is simple: to provide the highest quality cleaning services that protect your health and your home. We believe that everyone deserves to breathe clean air and live in a safe environment.
+                  At K.K. Air Quality LLC, our mission is simple: to provide the highest quality cleaning services that protect your health and your home. We believe that everyone deserves to breathe clean air and live in a safe environment.
                 </p>
                 <p className="text-lg text-body leading-relaxed">
                   We started as a small family business and have grown to serve the entire state of Georgia, but we've never lost our commitment to personal service and professional excellence.
@@ -33,7 +33,7 @@ export default function About() {
               </div>
               <div className="grid grid-cols-2 gap-6">
                 <div className="flex flex-col gap-2">
-                  <span className="text-4xl font-bold text-brand-blue">15+</span>
+                  <span className="text-4xl font-bold text-brand-blue">20+</span>
                   <span className="text-sm font-bold text-headline uppercase tracking-wider">Years Experience</span>
                 </div>
                 <div className="flex flex-col gap-2">
@@ -88,7 +88,7 @@ export default function About() {
       <section className="py-24 bg-white">
         <div className="container mx-auto px-4 md:px-6 text-center">
           <div className="max-w-3xl mx-auto flex flex-col gap-8">
-            <h2 className="text-3xl md:text-4xl">Experience the Georgia Air Difference</h2>
+            <h2 className="text-3xl md:text-4xl">Experience the K.K. Air Quality Difference</h2>
             <p className="text-lg text-body">
               Join the thousands of Georgia homeowners who trust us with their air quality and safety.
             </p>

@@ -44,8 +44,8 @@ export default function Contact() {
                     <Mail size={24} />
                   </div>
                   <h4 className="text-lg font-bold">Email Us</h4>
-                  <a href="mailto:info@georgiaairvent.com" className="text-headline font-semibold hover:text-brand-blue transition-colors">
-                    info@georgiaairvent.com
+                  <a href="mailto:clondappla@gmail.com" className="text-headline font-semibold hover:text-brand-blue transition-colors">
+                    clondappla@gmail.com
                   </a>
                   <p className="text-sm text-gray-500">We reply within 24 hours</p>
                 </div>

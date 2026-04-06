@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle2, Phone, Star } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Phone, Star, Flame, Wind, ShieldCheck, Sparkles } from 'lucide-react';
 import { motion } from 'motion/react';
 import { cn } from '@/lib/utils';
 import TrustBar from '@/components/TrustBar';
@@ -33,22 +33,26 @@ const beforeAfterCards = [
   {
     type: "Before",
     text: "Lint buildup creates a serious fire hazard",
-    status: "danger"
+    status: "danger",
+    icon: Flame
   },
   {
     type: "After",
     text: "Cleaning reduces fire risk",
-    status: "success"
+    status: "success",
+    icon: ShieldCheck
   },
   {
     type: "Before",
     text: "Dust and allergens circulate",
-    status: "danger"
+    status: "danger",
+    icon: Wind
   },
   {
     type: "After",
     text: "Cleaner ducts improve air quality",
-    status: "success"
+    status: "success",
+    icon: Sparkles
   }
 ];
 
@@ -56,56 +60,55 @@ export default function Home() {
   return (
     <div className="flex flex-col w-full">
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-white pt-16 pb-24 md:pt-24 md:pb-32">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <section className="relative overflow-hidden bg-white pt-8 pb-12 md:pt-24 md:pb-32">
+        <div className="container mx-auto px-3 md:px-6">
+          <div className="grid grid-cols-2 gap-3 sm:gap-6 md:gap-12 items-center">
             <motion.div 
               initial={{ opacity: 0, x: -30 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
-              className="flex flex-col gap-8"
+              className="flex flex-col gap-3 sm:gap-5 md:gap-8"
             >
-              <div className="flex flex-col gap-4">
-                <span className="text-brand-gold font-bold tracking-widest uppercase text-sm">Premium Cleaning Services</span>
-                <h1 className="text-4xl md:text-5xl lg:text-6xl leading-tight">
-                  Professional Air Duct & <br className="hidden md:block" />
-                  <span className="text-brand-blue">Dryer Vent Cleaning</span>
+              <div className="flex flex-col gap-1.5 sm:gap-3 md:gap-4">
+                <span className="text-brand-gold font-bold tracking-widest uppercase text-[8px] sm:text-[10px] md:text-sm">Premium Cleaning Services</span>
+                <h1 className="text-lg sm:text-2xl md:text-4xl lg:text-6xl leading-tight">
+                  Professional Air Duct &<br />
+                  Dryer Vent Cleaning
                 </h1>
-                <p className="text-xl text-body leading-relaxed max-w-xl">
+                <p className="text-[10px] sm:text-xs md:text-lg lg:text-xl text-body leading-relaxed max-w-xl">
                   Improve your air quality, increase airflow, and reduce fire risks — all in one professional visit.
                 </p>
               </div>
 
-              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <ul className="grid grid-cols-1 xl:grid-cols-2 gap-1.5 sm:gap-2 md:gap-4">
                 {[
                   "Cleaner air for your family",
                   "Reduced fire hazards",
                   "Better HVAC performance",
                   "Improved airflow"
                 ].map((item, i) => (
-                  <li key={i} className="flex items-center gap-3 text-headline font-semibold">
-                    <CheckCircle2 className="text-brand-gold" size={20} />
-                    {item}
+                  <li key={i} className="flex items-center gap-1.5 sm:gap-2 md:gap-3 text-[9px] sm:text-[11px] md:text-base text-headline font-semibold">
+                    <CheckCircle2 className="text-brand-gold w-3 h-3 sm:w-4 sm:h-4 md:w-5 md:h-5 shrink-0" />
+                    <span className="leading-tight">{item}</span>
                   </li>
                 ))}
               </ul>
 
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link to="/contact" className="btn-gold px-8 py-4 text-center">
+              <div className="flex flex-col xl:flex-row gap-2 sm:gap-3 md:gap-4">
+                <Link to="/contact" className="btn-gold px-2 py-1.5 sm:px-4 sm:py-2 md:px-8 md:py-4 text-center text-[9px] sm:text-[11px] md:text-base">
                   Book Now
                 </Link>
-                <Link to="/contact" className="btn-blue px-8 py-4 text-center">
+                <Link to="/contact" className="btn-blue px-2 py-1.5 sm:px-4 sm:py-2 md:px-8 md:py-4 text-center text-[9px] sm:text-[11px] md:text-base">
                   Get Free Quote
                 </Link>
               </div>
 
-              <div className="flex items-center gap-4 pt-4">
-                <div className="w-12 h-12 rounded-full bg-brand-blue/10 flex items-center justify-center text-brand-blue">
-                  <Phone size={24} />
+              <div className="flex items-center gap-2 sm:gap-3 md:gap-4 pt-1 sm:pt-2 md:pt-4">
+                <div className="w-6 h-6 sm:w-8 sm:h-8 md:w-12 md:h-12 rounded-full bg-brand-blue/10 flex items-center justify-center text-brand-blue shrink-0">
+                  <Phone className="w-3 h-3 sm:w-4 sm:h-4 md:w-6 md:h-6" />
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-sm text-gray-500 font-medium">Call for immediate service</span>
-                  <a href="tel:+14708382105" className="text-xl font-bold text-headline hover:text-brand-blue transition-colors">
+                  <a href="tel:+14708382105" className="text-[11px] sm:text-sm md:text-xl font-bold text-headline hover:text-brand-blue transition-colors">
                     (470) 838-2105
                   </a>
                 </div>
@@ -116,25 +119,25 @@ export default function Home() {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="relative flex justify-center lg:justify-end"
+              className="relative flex justify-end"
             >
               <div className="relative w-full max-w-md">
-                <div className="absolute -inset-4 bg-brand-gold/10 rounded-3xl -rotate-3 -z-10"></div>
+                <div className="absolute -inset-2 sm:-inset-3 md:-inset-4 bg-brand-gold/10 rounded-xl sm:rounded-2xl md:rounded-3xl -rotate-3 -z-10"></div>
                 <img 
                   src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=800&h=1200" 
                   alt="Professional technician cleaning a vent with specialized equipment" 
-                  className="rounded-2xl shadow-2xl w-full object-cover aspect-[3/4] lg:aspect-auto"
+                  className="rounded-lg sm:rounded-xl md:rounded-2xl shadow-xl md:shadow-2xl w-full object-cover aspect-[3/4] lg:aspect-auto"
                   referrerPolicy="no-referrer"
                 />
-                <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl border border-border flex items-center gap-4">
+                <div className="absolute -bottom-2 -left-2 sm:-bottom-4 sm:-left-4 md:-bottom-6 md:-left-6 bg-white p-1.5 sm:p-3 md:p-6 rounded-md sm:rounded-lg md:rounded-xl shadow-md md:shadow-xl border border-border flex items-center gap-1 sm:gap-2 md:gap-4">
                   <div className="flex text-brand-gold">
                     {[1, 2, 3, 4, 5].map((star) => (
-                      <Star key={star} size={20} fill="currentColor" />
+                      <Star key={star} className="w-2 h-2 sm:w-3 sm:h-3 md:w-5 md:h-5" fill="currentColor" />
                     ))}
                   </div>
                   <div className="flex flex-col">
-                    <span className="font-bold text-headline leading-tight">5-Star Rated</span>
-                    <span className="text-xs text-gray-500 font-medium tracking-wide uppercase">Service</span>
+                    <span className="font-bold text-headline leading-tight text-[7px] sm:text-[9px] md:text-base">5-Star Rated</span>
+                    <span className="text-[5px] sm:text-[7px] md:text-xs text-gray-500 font-medium tracking-wide uppercase">Service</span>
                   </div>
                 </div>
               </div>
@@ -158,17 +161,29 @@ export default function Home() {
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                {beforeAfterCards.map((card, i) => (
-                  <div key={i} className="card-shadow p-6 flex flex-col gap-2">
-                    <span className={cn(
-                      "text-xs font-bold uppercase tracking-widest",
-                      card.type === "Before" ? "text-red-500" : "text-green-600"
-                    )}>
-                      {card.type}
-                    </span>
-                    <p className="font-bold text-headline">{card.text}</p>
-                  </div>
-                ))}
+                {beforeAfterCards.map((card, i) => {
+                  const Icon = card.icon;
+                  return (
+                    <div key={i} className="card-shadow p-6 flex flex-col gap-3">
+                      <div className="flex items-center gap-2">
+                        <Icon 
+                          className={cn(
+                            "shrink-0",
+                            card.type === "Before" ? "text-red-500" : "text-emerald-500"
+                          )} 
+                          size={20} 
+                        />
+                        <span className={cn(
+                          "text-xs font-bold uppercase tracking-widest",
+                          card.type === "Before" ? "text-red-500" : "text-emerald-500"
+                        )}>
+                          {card.type}
+                        </span>
+                      </div>
+                      <p className="font-bold text-headline">{card.text}</p>
+                    </div>
+                  );
+                })}
               </div>
             </div>
 

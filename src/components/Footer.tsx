@@ -51,8 +51,8 @@ export default function Footer() {
                 <Mail className="text-brand-gold shrink-0" size={20} />
                 <div className="flex flex-col">
                   <span className="text-sm text-gray-400">Email Us</span>
-                  <a href="mailto:info@georgiaairvent.com" className="font-semibold hover:text-brand-gold transition-colors">
-                    info@georgiaairvent.com
+                  <a href="mailto:clondappla@gmail.com" className="font-semibold hover:text-brand-gold transition-colors">
+                    clondappla@gmail.com
                   </a>
                 </div>
               </li>
@@ -88,7 +88,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400">
-          <p>© 2026 Georgia Air Duct & Dryer Vent Cleaning. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} K.K. Air Quality LLC. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
