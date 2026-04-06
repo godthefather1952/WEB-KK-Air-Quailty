@@ -28,19 +28,22 @@ export default function ServiceAreas() {
         </motion.div>
         
         <motion.div 
-          initial={isMobile ? { opacity: 0, y: 10 } : {}}
-          whileInView={isMobile ? { opacity: 1, y: 0 } : {}}
+          initial={{ opacity: 0, y: isMobile ? 10 : 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.3 }}
+          transition={{ duration: isMobile ? 0.4 : 0.6 }}
           className="flex flex-wrap justify-center gap-3 md:gap-4 max-w-5xl mx-auto"
         >
           {cities.map((city, index) => (
             <motion.div
               key={city}
-              initial={isMobile ? {} : { opacity: 0, y: 10 }}
-              whileInView={isMobile ? {} : { opacity: 1, y: 0 }}
+              initial={{ opacity: 0, y: 10 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={isMobile ? {} : { delay: index * 0.05 }}
+              transition={{ 
+                duration: 0.3,
+                delay: isMobile ? (index % 4) * 0.05 : index * 0.05 
+              }}
               className="bg-white border border-border rounded-full px-6 py-3 text-headline font-semibold shadow-sm hover:border-brand-gold hover:text-brand-gold hover:shadow-md transition-all cursor-default"
             >
               {city}
