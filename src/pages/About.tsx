@@ -66,7 +66,7 @@ export default function About() {
             >
               <div className="absolute -inset-4 bg-brand-gold/10 rounded-3xl rotate-3 -z-10"></div>
               <img 
-                src="https://picsum.photos/seed/about-team/800/600" 
+                src="/public/hero-technician.jpg" 
                 alt="Our professional team" 
                 className="rounded-2xl shadow-xl w-full object-cover aspect-[4/3]"
                 referrerPolicy="no-referrer"

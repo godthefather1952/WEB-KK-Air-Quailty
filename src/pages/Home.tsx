@@ -127,7 +127,7 @@ export default function Home() {
               <div className="relative w-full max-w-md">
                 <div className="absolute -inset-2 sm:-inset-3 md:-inset-4 bg-brand-gold/10 rounded-xl sm:rounded-2xl md:rounded-3xl -rotate-3 -z-10"></div>
                 <img 
-                  src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=800&h=1200" 
+                  src="/public/herodefault.jpg" 
                   alt="Professional technician cleaning a vent with specialized equipment" 
                   className="rounded-lg sm:rounded-xl md:rounded-2xl shadow-xl md:shadow-2xl w-full object-cover aspect-[3/4] lg:aspect-auto"
                   referrerPolicy="no-referrer"
