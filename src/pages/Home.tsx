@@ -106,6 +106,18 @@ export default function Home() {
                 </Link>
               </div>
 
+              <div className="flex flex-col gap-1">
+                <p className="text-[8px] sm:text-[10px] md:text-xs text-brand-blue font-bold uppercase tracking-wider">Busy Now?</p>
+                <a 
+                  href="https://calendly.com/kkairquality/30min?back=1&month=2026-04"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center bg-brand-gold text-white hover:bg-brand-blue px-3 py-1.5 sm:px-4 sm:py-2 md:px-6 md:py-3 rounded-full text-[9px] sm:text-[11px] md:text-sm font-bold transition-all duration-300 shadow-md w-fit"
+                >
+                  Schedule Call
+                </a>
+              </div>
+
               <div className="flex items-center gap-2 sm:gap-3 md:gap-4 pt-1 sm:pt-2 md:pt-4">
                 <div className="w-6 h-6 sm:w-8 sm:h-8 md:w-12 md:h-12 rounded-full bg-brand-blue/10 flex items-center justify-center text-brand-blue shrink-0">
                   <Phone className="w-3 h-3 sm:w-4 sm:h-4 md:w-6 md:h-6" />
@@ -286,6 +298,18 @@ export default function Home() {
               <Link to="/contact#contact-form" className="bg-white text-brand-blue hover:bg-blue-50 font-bold py-4 px-10 rounded-lg transition-all w-full sm:w-auto">
                 Get Free Quote
               </Link>
+            </div>
+
+            <div className="flex flex-col items-center gap-2">
+              <p className="text-sm text-blue-200 font-medium uppercase tracking-wider">Busy Now?</p>
+              <a 
+                href="https://calendly.com/kkairquality/30min?back=1&month=2026-04"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center bg-white text-brand-blue hover:bg-brand-gold hover:text-white px-8 py-3 rounded-full text-base font-bold transition-all duration-300 shadow-lg"
+              >
+                Schedule Call
+              </a>
             </div>
 
             <div className="flex flex-col items-center gap-2 pt-4">
