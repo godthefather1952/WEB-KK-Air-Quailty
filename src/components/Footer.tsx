@@ -84,7 +84,7 @@ export default function Footer() {
           <div className="flex flex-col gap-6">
             <Link to="/" className="flex items-center gap-2">
               <img 
-                src="/public/logo.png" 
+                src="/logo.png" 
                 alt="K.K. Air Quality LLC Logo" 
                 className="h-12 w-auto object-contain brightness-0 invert"
                 referrerPolicy="no-referrer"
@@ -146,7 +146,7 @@ export default function Footer() {
             <div className="mt-6 pt-6 border-t border-white/10 flex flex-col items-center gap-2">
               <p className="text-xs text-gray-400 font-medium uppercase tracking-wider">Busy Now?</p>
               <a 
-                href="https://calendly.com/kkairquality/30min?back=1&month=2026-04"
+                href="https://calendly.com/kkairquality/30min"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center bg-white text-brand-blue hover:bg-brand-gold hover:text-white py-2 rounded-full text-sm font-bold transition-all duration-300 shadow-sm"

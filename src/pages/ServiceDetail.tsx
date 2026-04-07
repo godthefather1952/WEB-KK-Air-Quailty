@@ -188,7 +188,7 @@ export default function ServiceDetail() {
                   <div className="mt-4 pt-4 border-t border-white/10 flex flex-col items-center gap-2">
                     <p className="text-xs text-blue-200 font-bold uppercase tracking-widest">Busy Now?</p>
                     <a 
-                      href="https://calendly.com/kkairquality/30min?back=1&month=2026-04"
+                      href="https://calendly.com/kkairquality/30min"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full inline-flex items-center justify-center bg-white text-brand-blue hover:bg-brand-gold hover:text-white py-3 rounded-full text-sm font-bold transition-all duration-300 shadow-sm"

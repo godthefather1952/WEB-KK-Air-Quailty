@@ -109,7 +109,7 @@ export default function Home() {
               <div className="flex flex-col gap-1">
                 <p className="text-[8px] sm:text-[10px] md:text-xs text-brand-blue font-bold uppercase tracking-wider">Busy Now?</p>
                 <a 
-                  href="https://calendly.com/kkairquality/30min?back=1&month=2026-04"
+                  href="https://calendly.com/kkairquality/30min"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center bg-brand-gold text-white hover:bg-brand-blue px-3 py-1.5 sm:px-4 sm:py-2 md:px-6 md:py-3 rounded-full text-[9px] sm:text-[11px] md:text-sm font-bold transition-all duration-300 shadow-md w-fit"
@@ -139,7 +139,7 @@ export default function Home() {
               <div className="relative w-full max-w-md">
                 <div className="absolute -inset-2 sm:-inset-3 md:-inset-4 bg-brand-gold/10 rounded-xl sm:rounded-2xl md:rounded-3xl -rotate-3 -z-10"></div>
                 <img 
-                  src="/public/herodefault.jpg" 
+                  src="/herodefault.jpg" 
                   alt="Professional technician cleaning a vent with specialized equipment" 
                   className="rounded-lg sm:rounded-xl md:rounded-2xl shadow-xl md:shadow-2xl w-full object-cover aspect-[3/4] lg:aspect-auto"
                   referrerPolicy="no-referrer"
@@ -216,8 +216,8 @@ export default function Home() {
               className="flex flex-col gap-4"
             >
               <BeforeAfterSlider 
-                beforeImage="/public/before.jpg"
-                afterImage="/public/after.jpg"
+                beforeImage="/before.jpg"
+                afterImage="/after.jpg"
               />
               <p className="text-center text-sm text-gray-500 italic">Drag the slider to compare</p>
             </motion.div>
@@ -303,7 +303,7 @@ export default function Home() {
             <div className="flex flex-col items-center gap-2">
               <p className="text-sm text-blue-200 font-medium uppercase tracking-wider">Busy Now?</p>
               <a 
-                href="https://calendly.com/kkairquality/30min?back=1&month=2026-04"
+                href="https://calendly.com/kkairquality/30min"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center bg-white text-brand-blue hover:bg-brand-gold hover:text-white px-8 py-3 rounded-full text-base font-bold transition-all duration-300 shadow-lg"
