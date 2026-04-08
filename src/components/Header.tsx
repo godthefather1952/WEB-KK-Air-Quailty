@@ -59,7 +59,7 @@ export default function Header() {
           className="flex items-center gap-2 group"
         >
           <img 
-            src="/logo.png" 
+            src="public/logo.png" 
             alt="K.K. Air Quality LLC Logo" 
             className="h-12 md:h-16 w-auto object-contain transition-transform group-hover:scale-105"
             referrerPolicy="no-referrer"
