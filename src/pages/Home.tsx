@@ -13,13 +13,13 @@ const services = [
   {
     title: "Air Duct Cleaning",
     description: "We remove dust and allergens to improve airflow and indoor air quality.",
-    image: "https://picsum.photos/seed/ducts/600/400",
+    image: "public/after.jpg",
     link: "/services/air-duct-cleaning"
   },
   {
     title: "Dryer Vent Cleaning",
     description: "We remove lint buildup to reduce fire risk and improve dryer efficiency.",
-    image: "https://picsum.photos/seed/dryer/600/400",
+    image: "public/dryervent.png",
     link: "/services/dryer-vent-cleaning"
   },
   {
