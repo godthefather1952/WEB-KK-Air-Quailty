@@ -43,27 +43,27 @@ export default function Contact() {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div className="flex flex-col gap-4 p-6 bg-background rounded-2xl border border-border text-center items-center">
-                  <div className="w-12 h-12 rounded-lg bg-brand-blue/10 flex items-center justify-center text-brand-blue">
+                <a href="tel:+14708382105" className="flex flex-col gap-4 p-6 bg-background rounded-2xl border border-border text-center items-center hover:border-brand-blue hover:shadow-md transition-all group">
+                  <div className="w-12 h-12 rounded-lg bg-brand-blue/10 flex items-center justify-center text-brand-blue group-hover:bg-brand-blue group-hover:text-white transition-colors">
                     <Phone size={24} />
                   </div>
                   <h4 className="text-lg font-bold">Call Us</h4>
-                  <a href="tel:+14708382105" className="text-xl font-bold text-brand-blue hover:text-brand-gold transition-colors">
+                  <span className="text-xl font-bold text-brand-blue group-hover:text-brand-gold transition-colors">
                     (470) 838-2105
-                  </a>
+                  </span>
                   <p className="text-sm text-gray-500">Mon-Sat: 7am - 9pm</p>
-                </div>
+                </a>
 
-                <div className="flex flex-col gap-4 p-6 bg-background rounded-2xl border border-border text-center items-center">
-                  <div className="w-12 h-12 rounded-lg bg-brand-blue/10 flex items-center justify-center text-brand-blue">
+                <a href="mailto:info@kkairquality.com" className="flex flex-col gap-4 p-6 bg-background rounded-2xl border border-border text-center items-center hover:border-brand-blue hover:shadow-md transition-all group">
+                  <div className="w-12 h-12 rounded-lg bg-brand-blue/10 flex items-center justify-center text-brand-blue group-hover:bg-brand-blue group-hover:text-white transition-colors">
                     <Mail size={24} />
                   </div>
                   <h4 className="text-lg font-bold">Email Us</h4>
-                  <a href="mailto:info@kkairquality.com" className="text-headline font-semibold hover:text-brand-blue transition-colors">
+                  <span className="text-headline font-semibold group-hover:text-brand-blue transition-colors">
                     info@kkairquality.com
-                  </a>
+                  </span>
                   <p className="text-sm text-gray-500">We reply within 24 hours</p>
-                </div>
+                </a>
 
                 <div className="flex flex-col gap-4 p-6 bg-background rounded-2xl border border-border text-center items-center">
                   <div className="w-12 h-12 rounded-lg bg-brand-blue/10 flex items-center justify-center text-brand-blue">

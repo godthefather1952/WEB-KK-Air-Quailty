@@ -12,6 +12,8 @@
   --color-body: #6B7280;
   --color-border: #E5E7EB;
   --color-footer: #1E3A5F;
+
+  --animate-bounce-slow: bounce 3s infinite;
 }
 
 .glass-header {

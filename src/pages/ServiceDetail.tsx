@@ -55,7 +55,7 @@ const serviceData: Record<string, any> = {
   },
   'hvac-inspection': {
     title: "HVAC Inspection",
-    heroImage: "https://picsum.photos/seed/hvac-hero/1200/600",
+    heroImage: "public/heroinspect.png",
     description: "Prevent costly breakdowns and ensure your system is running at peak performance with our comprehensive HVAC inspection and maintenance service.",
     signs: [
       "Unusual noises coming from the unit",
