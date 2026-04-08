@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin } from 'lucide-react';
+import logo from '@/assets/logo.png';
 
 export default function Footer() {
   return (
@@ -11,7 +12,7 @@ export default function Footer() {
           <div className="flex flex-col gap-6">
             <Link to="/" className="flex items-center gap-2">
               <img 
-                src="/public/logo.png" 
+                src={logo} 
                 alt="K.K. Air Quality LLC Logo" 
                 className="h-12 w-auto object-contain brightness-0 invert"
                 referrerPolicy="no-referrer"

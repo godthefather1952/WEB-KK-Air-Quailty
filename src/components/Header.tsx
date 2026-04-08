@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Phone, Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { cn } from '@/lib/utils';
+import logo from '@/assets/logo.png';
 
 const navLinks = [
   { name: 'Home', href: '/' },
@@ -59,7 +60,7 @@ export default function Header() {
           className="flex items-center gap-2 group"
         >
           <img 
-            src="/public/logo.png" 
+            src={logo} 
             alt="K.K. Air Quality LLC Logo" 
             className="h-12 md:h-16 w-auto object-contain transition-transform group-hover:scale-105"
             referrerPolicy="no-referrer"

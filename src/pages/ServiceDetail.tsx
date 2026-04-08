@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { CheckCircle2, Phone, ArrowRight, ShieldCheck, Zap, Wind, Flame } from 'lucide-react';
 import { motion } from 'motion/react';
 import { useIsMobile } from '@/hooks/useIsMobile';
+import heroinspect from '@/assets/heroinspect.png';
 
 const serviceData: Record<string, any> = {
   'air-duct-cleaning': {
@@ -55,7 +56,7 @@ const serviceData: Record<string, any> = {
   },
   'hvac-inspection': {
     title: "HVAC Inspection",
-    heroImage: "/heroinspect.png",
+    heroImage: heroinspect,
     description: "Prevent costly breakdowns and ensure your system is running at peak performance with our comprehensive HVAC inspection and maintenance service.",
     signs: [
       "Unusual noises coming from the unit",

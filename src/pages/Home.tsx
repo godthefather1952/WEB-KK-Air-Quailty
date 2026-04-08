@@ -8,6 +8,10 @@ import TrustBar from '@/components/TrustBar';
 import BeforeAfterSlider from '@/components/BeforeAfterSlider';
 import ServiceAreas from '@/components/ServiceAreas';
 import FAQ from '@/components/FAQ';
+import herohvac from '@/assets/herohvac.png';
+import herodefault from '@/assets/herodefault.jpg';
+import beforeImg from '@/assets/before.jpg';
+import afterImg from '@/assets/after.jpg';
 
 const services = [
   {
@@ -25,7 +29,7 @@ const services = [
   {
     title: "HVAC Inspection",
     description: "We inspect systems to prevent costly issues and ensure peak performance.",
-    image: "/herohvac.png",
+    image: herohvac,
     link: "/services/hvac-inspection"
   }
 ];
@@ -134,7 +138,7 @@ export default function Home() {
             >
               <div className="relative w-full max-w-md">
                 <img 
-                  src="/herodefault.jpg" 
+                  src={herodefault} 
                   alt="Professional technician cleaning a vent with specialized equipment" 
                   className="rounded-lg sm:rounded-xl md:rounded-2xl shadow-xl md:shadow-2xl w-full object-cover aspect-[3/4] lg:aspect-auto"
                   referrerPolicy="no-referrer"
@@ -211,8 +215,8 @@ export default function Home() {
               className="flex flex-col gap-4"
             >
               <BeforeAfterSlider 
-                beforeImage="/before.jpg"
-                afterImage="/after.jpg"
+                beforeImage={beforeImg}
+                afterImage={afterImg}
               />
               <p className="text-center text-sm text-gray-500 italic">Drag the slider to compare</p>
             </motion.div>

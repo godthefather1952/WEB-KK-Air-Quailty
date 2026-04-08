@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ShieldCheck, Users, Award, Target } from 'lucide-react';
 import { motion } from 'motion/react';
 import { useIsMobile } from '@/hooks/useIsMobile';
+import herodefault from '@/assets/herodefault.jpg';
 
 export default function About() {
   const isMobile = useIsMobile();
@@ -65,7 +66,7 @@ export default function About() {
               className="relative"
             >
               <img 
-                src="/public/herodefault.jpg" 
+                src={herodefault} 
                 alt="Our professional team" 
                 className="rounded-2xl shadow-xl w-full object-cover aspect-[4/3]"
                 referrerPolicy="no-referrer"
