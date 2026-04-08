@@ -170,7 +170,7 @@ export default function ServiceDetail() {
             {/* Sidebar */}
             <div className="flex flex-col gap-8">
               <div className="bg-brand-blue rounded-2xl p-8 text-white flex flex-col gap-6 sticky top-24">
-                <h3 className="text-2xl text-white">Book Your Service</h3>
+                <h3 className="text-2xl text-white">Schedule Your Service</h3>
                 <p className="text-blue-100">
                   Ready to experience the difference? Contact us now for a free quote or to schedule your appointment.
                 </p>
@@ -182,11 +182,15 @@ export default function ServiceDetail() {
                     <Phone size={20} />
                     (470) 838-2105
                   </a>
-                  <Link to="/contact#contact-form" className="btn-gold text-center py-4">
-                    Get Free Quote
-                  </Link>
+                  <a 
+                    href="https://calendly.com/kkairquality/30min"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-gold text-center py-4"
+                  >
+                    Schedule Call
+                  </a>
                   <div className="mt-4 pt-4 border-t border-white/10 flex flex-col items-center gap-2">
-                    <p className="text-xs text-blue-200 font-bold uppercase tracking-widest">Busy Now?</p>
                     <a 
                       href="https://calendly.com/kkairquality/30min"
                       target="_blank"
@@ -215,7 +219,14 @@ export default function ServiceDetail() {
               Regular maintenance is the key to a healthy home and an efficient HVAC system. Schedule your {service.title} today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link to="/contact#contact-form" className="btn-gold px-10 py-4">Book Now</Link>
+              <a 
+                href="https://calendly.com/kkairquality/30min"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-gold px-10 py-4 text-center"
+              >
+                Schedule Call
+              </a>
               <a href="tel:+14708382105" className="btn-blue px-10 py-4 flex items-center justify-center gap-2">
                 <Phone size={20} /> Call Us
               </a>

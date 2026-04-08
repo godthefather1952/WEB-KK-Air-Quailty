@@ -1,79 +1,6 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, Mail, MapPin, CheckCircle2 } from 'lucide-react';
-
-function FooterForm() {
-  const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
-
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    setStatus('loading');
-    const form = e.currentTarget;
-    const formData = new FormData(form);
-    const data = {
-      name: formData.get('name'),
-      phone: formData.get('phone'),
-      source: 'Footer Form'
-    };
-
-    try {
-      const response = await fetch('/api/send-request', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data)
-      });
-      const result = await response.json();
-      if (result.success) {
-        setStatus('success');
-        form.reset();
-        setTimeout(() => setStatus('idle'), 5000);
-      } else {
-        setStatus('error');
-      }
-    } catch (err) {
-      console.error('Submit error:', err);
-      setStatus('error');
-    }
-  };
-
-  if (status === 'success') {
-    return (
-      <div className="bg-green-500/10 border border-green-500/20 rounded-lg p-4 flex items-center gap-3 text-green-400">
-        <CheckCircle2 size={20} />
-        <span className="text-sm font-medium">Request sent successfully!</span>
-      </div>
-    );
-  }
-
-  return (
-    <form className="flex flex-col gap-3" onSubmit={handleSubmit}>
-      <input 
-        type="text" 
-        name="name"
-        required
-        placeholder="Your Name" 
-        className="bg-white/10 border border-white/20 rounded-lg py-2 px-4 text-white placeholder:text-gray-400 focus:outline-none focus:border-brand-gold transition-colors"
-      />
-      <input 
-        type="tel" 
-        name="phone"
-        required
-        placeholder="Phone Number" 
-        className="bg-white/10 border border-white/20 rounded-lg py-2 px-4 text-white placeholder:text-gray-400 focus:outline-none focus:border-brand-gold transition-colors"
-      />
-      <button 
-        type="submit" 
-        disabled={status === 'loading'}
-        className="btn-gold w-full py-2 disabled:opacity-50 disabled:cursor-not-allowed"
-      >
-        {status === 'loading' ? 'Sending...' : 'Send Request'}
-      </button>
-      {status === 'error' && (
-        <p className="text-xs text-red-400">Error sending request. Please try again.</p>
-      )}
-    </form>
-  );
-}
+import { Phone, Mail, MapPin } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -124,8 +51,8 @@ export default function Footer() {
                 <Mail className="text-brand-gold shrink-0" size={20} />
                 <div className="flex flex-col">
                   <span className="text-sm text-gray-400">Email Us</span>
-                  <a href="mailto:clondappla@gmail.com" className="font-semibold hover:text-brand-gold transition-colors">
-                    clondappla@gmail.com
+                  <a href="mailto:info@kkairquality.com" className="font-semibold hover:text-brand-gold transition-colors">
+                    info@kkairquality.com
                   </a>
                 </div>
               </li>
@@ -141,10 +68,8 @@ export default function Footer() {
 
           {/* Newsletter/Form */}
           <div>
-            <h4 className="text-lg font-bold mb-6 text-brand-gold">Get a Free Quote</h4>
-            <FooterForm />
-            <div className="mt-6 pt-6 border-t border-white/10 flex flex-col items-center gap-2">
-              <p className="text-xs text-gray-400 font-medium uppercase tracking-wider">Busy Now?</p>
+            <h4 className="text-lg font-bold mb-6 text-brand-gold">Schedule a Call</h4>
+            <div className="flex flex-col items-center gap-2">
               <a 
                 href="https://calendly.com/kkairquality/30min"
                 target="_blank"

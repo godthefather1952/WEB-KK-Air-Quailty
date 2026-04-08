@@ -97,25 +97,21 @@ export default function Home() {
                 ))}
               </ul>
 
-              <div className="flex flex-col xl:flex-row gap-2 sm:gap-3 md:gap-4">
-                <Link to="/contact#contact-form" className="btn-gold px-2 py-1.5 sm:px-4 sm:py-2 md:px-8 md:py-4 text-center text-[9px] sm:text-[11px] md:text-base">
-                  Book Now
-                </Link>
-                <Link to="/contact#contact-form" className="btn-blue px-2 py-1.5 sm:px-4 sm:py-2 md:px-8 md:py-4 text-center text-[9px] sm:text-[11px] md:text-base">
-                  Get Free Quote
-                </Link>
-              </div>
-
-              <div className="flex flex-col gap-1">
-                <p className="text-[8px] sm:text-[10px] md:text-xs text-brand-blue font-bold uppercase tracking-wider">Busy Now?</p>
+              <div className="flex flex-row gap-2 sm:gap-3 md:gap-4">
                 <a 
                   href="https://calendly.com/kkairquality/30min"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center bg-brand-gold text-white hover:bg-brand-blue px-3 py-1.5 sm:px-4 sm:py-2 md:px-6 md:py-3 rounded-full text-[9px] sm:text-[11px] md:text-sm font-bold transition-all duration-300 shadow-md w-fit"
+                  className="btn-gold flex-1 px-2 py-1.5 sm:px-4 sm:py-2 md:px-8 md:py-4 text-center text-[9px] sm:text-[11px] md:text-base"
                 >
                   Schedule Call
                 </a>
+                <Link 
+                  to="/contact" 
+                  className="btn-blue flex-1 px-2 py-1.5 sm:px-4 sm:py-2 md:px-8 md:py-4 text-center text-[9px] sm:text-[11px] md:text-base"
+                >
+                  Get Free Quote
+                </Link>
               </div>
 
               <div className="flex items-center gap-2 sm:gap-3 md:gap-4 pt-1 sm:pt-2 md:pt-4">
@@ -137,7 +133,6 @@ export default function Home() {
               className="relative flex justify-end"
             >
               <div className="relative w-full max-w-md">
-                <div className="absolute -inset-2 sm:-inset-3 md:-inset-4 bg-brand-gold/10 rounded-xl sm:rounded-2xl md:rounded-3xl -rotate-3 -z-10"></div>
                 <img 
                   src="/herodefault.jpg" 
                   alt="Professional technician cleaning a vent with specialized equipment" 
@@ -253,24 +248,25 @@ export default function Home() {
                   delay: isMobile ? 0 : i * 0.1 
                 }}
                 whileHover={isMobile ? {} : { y: -10 }}
-                className="card-shadow flex flex-col h-full"
+                className="card-shadow flex flex-col h-full group"
               >
-                <img 
-                  src={service.image} 
-                  alt={service.title} 
-                  className="w-full h-56 object-cover"
-                  referrerPolicy="no-referrer"
-                />
-                <div className="p-8 flex flex-col gap-4 flex-grow">
-                  <h3 className="text-xl">{service.title}</h3>
-                  <p className="text-body leading-relaxed">{service.description}</p>
-                  <Link 
-                    to={service.link} 
-                    className="mt-auto flex items-center gap-2 text-brand-blue font-bold hover:text-brand-gold transition-colors"
-                  >
-                    Learn More <ArrowRight size={18} />
-                  </Link>
-                </div>
+                <Link to={service.link} className="flex flex-col h-full">
+                  <img 
+                    src={service.image} 
+                    alt={service.title} 
+                    className="w-full h-56 object-cover"
+                    referrerPolicy="no-referrer"
+                  />
+                  <div className="p-8 flex flex-col gap-4 flex-grow">
+                    <h3 className="text-xl group-hover:text-brand-blue transition-colors">{service.title}</h3>
+                    <p className="text-body leading-relaxed">{service.description}</p>
+                    <div 
+                      className="mt-auto flex items-center gap-2 text-brand-blue font-bold group-hover:text-brand-gold transition-colors"
+                    >
+                      Learn More <ArrowRight size={18} />
+                    </div>
+                  </div>
+                </Link>
               </motion.div>
             ))}
           </div>
@@ -292,24 +288,17 @@ export default function Home() {
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-              <Link to="/contact#contact-form" className="btn-gold px-10 py-4 text-lg w-full sm:w-auto">
-                Book Now
-              </Link>
-              <Link to="/contact#contact-form" className="bg-white text-brand-blue hover:bg-blue-50 font-bold py-4 px-10 rounded-lg transition-all w-full sm:w-auto">
-                Get Free Quote
-              </Link>
-            </div>
-
-            <div className="flex flex-col items-center gap-2">
-              <p className="text-sm text-blue-200 font-medium uppercase tracking-wider">Busy Now?</p>
               <a 
                 href="https://calendly.com/kkairquality/30min"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center bg-white text-brand-blue hover:bg-brand-gold hover:text-white px-8 py-3 rounded-full text-base font-bold transition-all duration-300 shadow-lg"
+                className="btn-gold px-10 py-4 text-lg w-full sm:w-auto text-center"
               >
                 Schedule Call
               </a>
+              <Link to="/contact" className="bg-white text-brand-blue hover:bg-blue-50 font-bold py-4 px-10 rounded-lg transition-all w-full sm:w-auto text-center">
+                Get Free Quote
+              </Link>
             </div>
 
             <div className="flex flex-col items-center gap-2 pt-4">

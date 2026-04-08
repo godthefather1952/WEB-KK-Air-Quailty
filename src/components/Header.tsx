@@ -92,7 +92,7 @@ export default function Header() {
             <Phone size={18} />
             (470) 838-2105
           </a>
-          <Link to="/contact#contact-form" className="btn-gold">
+          <Link to="/contact" className="btn-gold">
             Book Now
           </Link>
         </div>
@@ -137,7 +137,7 @@ export default function Header() {
                   <Phone size={18} />
                   (470) 838-2105
                 </a>
-                <Link to="/contact#contact-form" className="btn-gold text-center">
+                <Link to="/contact" className="btn-gold text-center">
                   Book Now
                 </Link>
               </div>

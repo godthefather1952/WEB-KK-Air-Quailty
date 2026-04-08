@@ -64,9 +64,8 @@ export default function About() {
               transition={{ duration: isMobile ? 0.3 : 0.6 }}
               className="relative"
             >
-              <div className="absolute -inset-4 bg-brand-gold/10 rounded-3xl rotate-3 -z-10"></div>
               <img 
-                src="/public/hero-technician.jpg" 
+                src="/herodefault.jpg" 
                 alt="Our professional team" 
                 className="rounded-2xl shadow-xl w-full object-cover aspect-[4/3]"
                 referrerPolicy="no-referrer"
@@ -114,8 +113,15 @@ export default function About() {
               Join the thousands of Georgia homeowners who trust us with their air quality and safety.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link to="/contact" className="btn-gold px-10 py-4">Get a Free Quote</Link>
-              <Link to="/services" className="btn-blue px-10 py-4">View Our Services</Link>
+              <a 
+                href="https://calendly.com/kkairquality/30min"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-gold px-10 py-4 text-center"
+              >
+                Schedule Call
+              </a>
+              <Link to="/services" className="btn-blue px-10 py-4 text-center">View Our Services</Link>
             </div>
           </div>
         </div>
