@@ -25,7 +25,7 @@ const services = [
   {
     title: "HVAC Inspection",
     description: "We inspect systems to prevent costly issues and ensure peak performance.",
-    image: "public/herohvac.png",
+    image: "/herohvac.png",
     link: "/services/hvac-inspection"
   }
 ];

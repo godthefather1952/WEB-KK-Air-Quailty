@@ -65,7 +65,7 @@ export default function About() {
               className="relative"
             >
               <img 
-                src="/herodefault.jpg" 
+                src="/public/herodefault.jpg" 
                 alt="Our professional team" 
                 className="rounded-2xl shadow-xl w-full object-cover aspect-[4/3]"
                 referrerPolicy="no-referrer"
