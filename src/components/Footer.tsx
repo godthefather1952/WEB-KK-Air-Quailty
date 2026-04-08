@@ -11,7 +11,7 @@ export default function Footer() {
           <div className="flex flex-col gap-6">
             <Link to="/" className="flex items-center gap-2">
               <img 
-                src="public/logo.png" 
+                src="/public/logo.png" 
                 alt="K.K. Air Quality LLC Logo" 
                 className="h-12 w-auto object-contain brightness-0 invert"
                 referrerPolicy="no-referrer"

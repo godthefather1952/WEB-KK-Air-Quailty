@@ -13,19 +13,19 @@ const services = [
   {
     title: "Air Duct Cleaning",
     description: "We remove dust and allergens to improve airflow and indoor air quality.",
-    image: "public/after.jpg",
+    image: "/public/after.jpg",
     link: "/services/air-duct-cleaning"
   },
   {
     title: "Dryer Vent Cleaning",
     description: "We remove lint buildup to reduce fire risk and improve dryer efficiency.",
-    image: "public/dryervent.png",
+    image: "/public/dryervent.png",
     link: "/services/dryer-vent-cleaning"
   },
   {
     title: "HVAC Inspection",
     description: "We inspect systems to prevent costly issues and ensure peak performance.",
-    image: "public/herohvac.png",
+    image: "/public/herohvac.png",
     link: "/services/hvac-inspection"
   }
 ];
@@ -134,7 +134,7 @@ export default function Home() {
             >
               <div className="relative w-full max-w-md">
                 <img 
-                  src="/herodefault.jpg" 
+                  src="/public/herodefault.jpg" 
                   alt="Professional technician cleaning a vent with specialized equipment" 
                   className="rounded-lg sm:rounded-xl md:rounded-2xl shadow-xl md:shadow-2xl w-full object-cover aspect-[3/4] lg:aspect-auto"
                   referrerPolicy="no-referrer"
@@ -211,8 +211,8 @@ export default function Home() {
               className="flex flex-col gap-4"
             >
               <BeforeAfterSlider 
-                beforeImage="/before.jpg"
-                afterImage="/after.jpg"
+                beforeImage="/public/before.jpg"
+                afterImage="/public/after.jpg"
               />
               <p className="text-center text-sm text-gray-500 italic">Drag the slider to compare</p>
             </motion.div>
