@@ -12,18 +12,19 @@ import herohvac from '@/assets/herohvac.png';
 import herodefault from '@/assets/herodefault.jpg';
 import beforeImg from '@/assets/before.jpg';
 import afterImg from '@/assets/after.jpg';
+import dryervent from '@/assets/dryervent.png';
 
 const services = [
   {
     title: "Air Duct Cleaning",
     description: "We remove dust and allergens to improve airflow and indoor air quality.",
-    image: "https://picsum.photos/seed/ducts/600/400",
+    image: afterImg,
     link: "/services/air-duct-cleaning"
   },
   {
     title: "Dryer Vent Cleaning",
     description: "We remove lint buildup to reduce fire risk and improve dryer efficiency.",
-    image: "https://picsum.photos/seed/dryer/600/400",
+    image: dryervent,
     link: "/services/dryer-vent-cleaning"
   },
   {

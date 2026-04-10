@@ -62,6 +62,7 @@ export default function Footer() {
                 <div className="flex flex-col">
                   <span className="text-sm text-gray-400">Service Area</span>
                   <span className="font-semibold">Serving All of Georgia</span>
+                  <span className="text-sm text-gray-300 mt-1">1711 The Falls Parkway, Duluth, GA 30096</span>
                 </div>
               </li>
             </ul>

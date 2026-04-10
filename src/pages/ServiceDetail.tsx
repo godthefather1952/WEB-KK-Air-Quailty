@@ -4,11 +4,13 @@ import { CheckCircle2, Phone, ArrowRight, ShieldCheck, Zap, Wind, Flame } from '
 import { motion } from 'motion/react';
 import { useIsMobile } from '@/hooks/useIsMobile';
 import heroinspect from '@/assets/heroinspect.png';
+import dryervent from '@/assets/dryervent.png';
+import afterImg from '@/assets/after.jpg';
 
 const serviceData: Record<string, any> = {
   'air-duct-cleaning': {
     title: "Air Duct Cleaning",
-    heroImage: "https://picsum.photos/seed/duct-hero/1200/600",
+    heroImage: afterImg,
     description: "Professional air duct cleaning removes years of dust, allergens, and debris from your HVAC system, ensuring you and your family breathe the cleanest air possible.",
     signs: [
       "Visible dust buildup on vent covers",
@@ -32,7 +34,7 @@ const serviceData: Record<string, any> = {
   },
   'dryer-vent-cleaning': {
     title: "Dryer Vent Cleaning",
-    heroImage: "https://picsum.photos/seed/dryer-hero/1200/600",
+    heroImage: dryervent,
     description: "Lint buildup in dryer vents is a leading cause of house fires. Our professional cleaning service removes this hazard while improving your dryer's performance.",
     signs: [
       "Clothes taking longer than one cycle to dry",
