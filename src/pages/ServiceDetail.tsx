@@ -4,13 +4,14 @@ import { CheckCircle2, Phone, ArrowRight, ShieldCheck, Zap, Wind, Flame } from '
 import { motion } from 'motion/react';
 import { useIsMobile } from '@/hooks/useIsMobile';
 import heroinspect from '@/assets/heroinspect.png';
-import dryervent from '@/assets/dryervent.png';
+import dryervent from '@/assets/dryervent.jpg';
+import airduct from '@/assets/airduct.jpg';
 import afterImg from '@/assets/after.jpg';
 
 const serviceData: Record<string, any> = {
   'air-duct-cleaning': {
     title: "Air Duct Cleaning",
-    heroImage: afterImg,
+    heroImage: airduct,
     description: "Professional air duct cleaning removes years of dust, allergens, and debris from your HVAC system, ensuring you and your family breathe the cleanest air possible.",
     signs: [
       "Visible dust buildup on vent covers",

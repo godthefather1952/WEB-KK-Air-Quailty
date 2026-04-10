@@ -12,13 +12,14 @@ import herohvac from '@/assets/herohvac.png';
 import herodefault from '@/assets/herodefault.jpg';
 import beforeImg from '@/assets/before.jpg';
 import afterImg from '@/assets/after.jpg';
-import dryervent from '@/assets/dryervent.png';
+import dryervent from '@/assets/dryervent.jpg';
+import airduct from '@/assets/airduct.jpg';
 
 const services = [
   {
     title: "Air Duct Cleaning",
     description: "We remove dust and allergens to improve airflow and indoor air quality.",
-    image: afterImg,
+    image: airduct,
     link: "/services/air-duct-cleaning"
   },
   {
