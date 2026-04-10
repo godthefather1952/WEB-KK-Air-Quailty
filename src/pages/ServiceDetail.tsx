@@ -110,7 +110,7 @@ export default function ServiceDetail() {
             transition={{ duration: isMobile ? 0.3 : 0.6 }}
             className="max-w-3xl"
           >
-            <Link to="/services" className="text-brand-gold font-bold mb-4 flex items-center gap-2">
+            <Link to="/#services" className="text-brand-gold font-bold mb-4 flex items-center gap-2">
               <ArrowRight className="rotate-180" size={18} /> Back to Services
             </Link>
             <h1 className="text-4xl md:text-6xl text-white mb-6">{service.title}</h1>

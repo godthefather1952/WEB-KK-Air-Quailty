@@ -122,7 +122,7 @@ export default function About() {
               >
                 Schedule Call
               </a>
-              <Link to="/services" className="btn-blue px-10 py-4 text-center">View Our Services</Link>
+              <Link to="/#services" className="btn-blue px-10 py-4 text-center">View Our Services</Link>
             </div>
           </div>
         </div>

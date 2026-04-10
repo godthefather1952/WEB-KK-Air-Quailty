@@ -28,7 +28,7 @@ export default function Footer() {
             <h4 className="text-lg font-bold mb-6 text-brand-gold">Quick Links</h4>
             <ul className="flex flex-col gap-4">
               <li><Link to="/" className="text-gray-300 hover:text-white transition-colors">Home</Link></li>
-              <li><Link to="/services" className="text-gray-300 hover:text-white transition-colors">Our Services</Link></li>
+              <li><Link to="/#services" className="text-gray-300 hover:text-white transition-colors">Our Services</Link></li>
               <li><Link to="/about" className="text-gray-300 hover:text-white transition-colors">About Us</Link></li>
               <li><Link to="/reviews" className="text-gray-300 hover:text-white transition-colors">Customer Reviews</Link></li>
               <li><Link to="/contact" className="text-gray-300 hover:text-white transition-colors">Contact Us</Link></li>
